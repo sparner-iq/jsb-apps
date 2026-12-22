@@ -2,6 +2,11 @@
 
 Newest first. Dates are when the build was pushed.
 
+## Dec 22 2026 (sparner-iq fork)
+
+- **Cluster Themes 0.37.9 is back**, as it was before it was retired, with the `shared/`, `tools/` and `bench/` files of the same day (upstream commit 0d13d68).
+- **HUD Widgets 0.17.9:** starts again. `car_top.js` was missing from its `shared` list, so 0.17.8 stopped with "Cannot find module './car_top'". Checked on the bench, not on a car.
+
 ## Dec 16 2026
 
 - **Cluster Themes retired.** Its three themes, Apex, Veloce and Circuit, moved to Cluster Themes Pro 1.18.0, and the free app is no longer offered in the Store. A car that already has it keeps it as it is, without updates. HUD Widgets stays free.

@@ -284,58 +284,6 @@ const THEMES = {
         times: [170, 210, 245, 255], hot: [255, 30, 44, 255], red8: [255, 30, 44, 255], cool: [200, 206, 218, 255],
         icon: [246, 248, 252, 255], numWhite: [246, 248, 252, 255], amber: [255, 170, 30, 255],
     },
-    // Fiamma (Cluster Themes Pro, layout fiamma.json, tools/gen_fiamma.py): the owner's glowing orange tach mockup, white
-    // text, orange small letters.
-    fiamma: {
-        name: 'Fiamma',
-        fg: [250, 250, 250, 255], dim: [205, 205, 208, 255], track: [40, 40, 44, 255], arc: [255, 122, 10, 255],
-        glow: 0.6, stripe: false,
-        bar: { low: [255, 122, 10], mid: [255, 122, 10], high: [255, 30, 20], midAt: 'shift' },
-        rev: { from: [255, 30, 20], to: [255, 30, 20] },
-        bg: [0, 0, 0, 255], panel: [0, 0, 0, 255], line: [255, 122, 10, 255], head: [250, 250, 250, 255],
-        ink: [5, 4, 3, 255], soft: [190, 190, 194, 255], label: [250, 250, 250, 255], muted: [190, 190, 194, 255],
-        times: [205, 205, 208, 255], hot: [255, 30, 20, 255], red8: [255, 10, 5, 255], cool: [200, 206, 218, 255],
-        icon: [250, 250, 250, 255], numWhite: [250, 250, 250, 255], amber: [255, 170, 30, 255], accent: [255, 116, 8, 255],
-    },
-    // Angled (Cluster Themes Pro, layout angled.json, tools/gen_angled.py): the owner's angled red tach / map mockup as the
-    // plate, white numbers.
-    angled: {
-        name: 'Angled',
-        fg: [246, 249, 255, 255], dim: [150, 200, 255, 255], track: [20, 40, 70, 255], arc: [20, 130, 250, 255],
-        glow: 0.9, stripe: false,
-        bar: { low: [20, 130, 250], mid: [20, 130, 250], high: [240, 30, 45], midAt: 'shift' },
-        rev: { from: [240, 30, 45], to: [240, 30, 45] },
-        bg: [0, 0, 0, 255], panel: [0, 0, 0, 255], line: [40, 180, 250, 255], head: [246, 249, 255, 255],
-        ink: [3, 5, 9, 255], soft: [205, 225, 250, 255], label: [246, 249, 255, 255], muted: [110, 180, 250, 255],
-        times: [170, 210, 245, 255], hot: [245, 35, 50, 255], red8: [245, 35, 50, 255], cool: [200, 206, 218, 255],
-        icon: [246, 249, 255, 255], numWhite: [246, 249, 255, 255], amber: [255, 170, 30, 255],
-    },
-    // Angolo (Cluster Themes Pro, layout angolo.json, tools/gen_angolo.py): the owner's angular blue mockup as the plate,
-    // white squared numbers, pale blue units.
-    angolo: {
-        name: 'Angolo',
-        fg: [246, 249, 255, 255], dim: [150, 200, 255, 255], track: [20, 40, 70, 255], arc: [20, 130, 250, 255],
-        glow: 0.9, stripe: false,
-        bar: { low: [20, 130, 250], mid: [20, 130, 250], high: [240, 30, 45], midAt: 'shift' },
-        rev: { from: [240, 30, 45], to: [240, 30, 45] },
-        bg: [0, 0, 0, 255], panel: [0, 0, 0, 255], line: [40, 180, 250, 255], head: [246, 249, 255, 255],
-        ink: [3, 5, 9, 255], soft: [205, 225, 250, 255], label: [246, 249, 255, 255], muted: [110, 180, 250, 255],
-        times: [170, 210, 245, 255], hot: [245, 35, 50, 255], red8: [245, 35, 50, 255], cool: [200, 206, 218, 255],
-        icon: [246, 249, 255, 255], numWhite: [246, 249, 255, 255], amber: [255, 170, 30, 255],
-    },
-    // Gara (Cluster Themes Pro, layout gara.json, tools/gen_gara.py): the owner's neon race mockup as the plate, white
-    // italic numbers, pale blue units and tyre temperatures.
-    gara: {
-        name: 'Gara',
-        fg: [248, 250, 255, 255], dim: [150, 200, 255, 255], track: [20, 40, 60, 255], arc: [30, 150, 255, 255],
-        glow: 0.9, stripe: false,
-        bar: { low: [30, 150, 255], mid: [30, 150, 255], high: [255, 26, 60], midAt: 'shift' },
-        rev: { from: [255, 26, 60], to: [255, 26, 60] },
-        bg: [0, 0, 0, 255], panel: [0, 0, 0, 255], line: [80, 180, 255, 255], head: [248, 250, 255, 255],
-        ink: [3, 5, 9, 255], soft: [140, 210, 255, 255], label: [248, 250, 255, 255], muted: [110, 195, 255, 255],
-        times: [170, 210, 245, 255], hot: [255, 30, 50, 255], red8: [255, 30, 50, 255], cool: [200, 206, 218, 255],
-        icon: [248, 250, 255, 255], numWhite: [248, 250, 255, 255], amber: [255, 170, 30, 255],
-    },
     // Cromo (Cluster Themes Pro, layout cromo.json, tools/gen_cromo.py): five dials in polished dark chrome, a yellow needle,
     // yellow accents, white type.
     cromo: {
@@ -363,6 +311,18 @@ const THEMES = {
         soft: [244, 246, 250, 255], label: [244, 246, 250, 255], muted: [244, 246, 250, 255], times: [244, 246, 250, 255],   // all type white (Dec 6 2026)
         hot: [240, 24, 34, 255], red8: [255, 86, 72, 255], cool: [200, 206, 218, 255], icon: [240, 244, 250, 255],
         numWhite: [244, 246, 250, 255],
+    },
+    // Rosso (layout rosso.json, tools/gen_rosso.py): a round rev counter with the gear in its middle and a glow from under
+    // it to the revs, between two lens-shaped panels on red carbon; white type, grey labels, red accents.
+    rosso: {
+        name: 'Rosso',
+        fg: [246, 246, 248, 255], dim: [150, 148, 150, 255], track: [122, 64, 62, 255], arc: [246, 246, 248, 255],
+        glow: 0.85, stripe: false,
+        bar: { low: [230, 34, 30], mid: [230, 34, 30], high: [255, 60, 44], midAt: 'shift' },
+        rev: { from: [230, 34, 30], to: [230, 34, 30] },
+        bg: [0, 0, 0, 255], panel: [0, 0, 0, 255], line: [205, 205, 208, 255], head: [246, 246, 248, 255],
+        ink: [14, 13, 13, 255], accent: [230, 34, 30, 255], well: [0, 0, 0, 255], faint: [150, 148, 150, 255],
+        hot: [255, 60, 44, 255], cool: [200, 200, 206, 255], icon: [236, 236, 238, 255],
     },
     // Hexa (layout hexa.json, tools/gen_hexa.py): a glass rev arc over a floor of lit hex tiles, cyan-framed glass gauges
     // either side; white type, cyan icons and units, a red gear.

@@ -43,6 +43,9 @@ const TYPES = {
     giface: ['tach'],
     gineedle: ['tach'],
     gihv: ['bar'],
+    robase: ['geo', 'rows', 'prog', 'left', 'bars'],
+    ropod: ['tach'],
+    rogear: ['disc'],
     vibase: ['geo', 'aim', 'bar', 'card'],
     vitach: ['tach'],
     pitach: [],
@@ -51,19 +54,10 @@ const TYPES = {
     potach: ['ticks'],
     cotach: ['mask'],
     cobars: ['bars'],
-    gabar: ['bars', 'cfg'],
-    twbar: ['bars', 'cfg'],
-    fitach: ['mask', 'centre', 'box'],
-    fibars: ['boost', 'arcs', 'fuel'],
-    twarc: ['mask', 'centre', 'knots', 'signal'],
-    anband: ['mask', 'lvl'],
-    anlad: ['lads'],
-    anlights: ['lights'],
     cotyre: ['mask'],
     coflame: ['tips', 'mid'],
     sptach: ['mask', 'depth', 'knots', 'centre'],
     rttach: ['bar'],
-    gatach: ['bar', 'end', 'notch', 'lights'],
     swbar: ['bars', 'cfg'],
     cineedle: ['needles'],
     citach: ['needles'],
@@ -94,25 +88,6 @@ const TYPES = {
     nav: [],
 };
 const CLASSES = ['ambient', 'content', 'overlay', 'alert'];
-
-/**
- * What would hide the Waze map in its window: cluster-render draws the map just under the host connection's lowest
- * layer over the window, so a solid layer of that connection under the backdrop covers it (Veloce 1.29.0 and Fiamma
- * 1.31.0: a black window on the car). kit/tools/build.py refuses to build such a layout.
- */
-function mapCovers(widgets) {
-    const out = [];
-    widgets.filter((w) => w.holeWhen === 'mapUp' && Array.isArray(w.hole)).forEach((w) => {
-        const h = w.hole;
-        widgets.forEach((v) => {
-            if (v !== w && v.type === 'fill' && !v.hole && (v.conn || 0) === (w.conn || 0) && (v.z || 0) < (w.z || 0)
-                && v.x < h[0] + h[2] && v.x + v.w > h[0] && v.y < h[1] + h[3] && v.y + v.h > h[1]) {
-                out.push(v.id + ': would cover the map in "' + w.id + '"\'s window, give it another "conn"');
-            }
-        });
-    });
-    return out;
-}
 
 class Layouts {
     /** size: the target's [w, h] (800x480 HUD, 1920x720 cluster); widgets must fit on it. */
@@ -146,7 +121,7 @@ class Layouts {
         // once per warning per run: layouts are loaded again and again (previews, the page), and repeating the same
         // lines rotated the app's log away in seconds on the car (Nov 10 2026)
         if (!this._warned) this._warned = new Set();
-        visible.check(raw.widgets, target).concat(mapCovers(raw.widgets)).forEach((w) => {
+        visible.check(raw.widgets, target).forEach((w) => {
             const line = 'layout "' + name + '": ' + w;
             if (this._warned.has(line)) return;
             this._warned.add(line);
