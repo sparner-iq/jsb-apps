@@ -1,10 +1,10 @@
 # iDrive 7 apps
 
-Free apps for BMW iDrive 7 head units (MGU), installed through the community MGU Store. A fork of [jsbaughman/apps](https://github.com/jsbaughman/apps), itself a fork of [bimmer-lab/apps](https://github.com/bimmer-lab/apps), that keeps the last free version of Cluster Themes.
+Free apps for BMW iDrive 7 head units (MGU), installed through the community MGU Store. A fork of [jsbaughman/apps](https://github.com/jsbaughman/apps), itself a fork of [bimmer-lab/apps](https://github.com/bimmer-lab/apps), that keeps the free Cluster Themes, with all eleven themes of version 0.36.
 
 | App | Version | What it does |
 | --- | --- | --- |
-| [Cluster Themes](apps/cluster_themes/README.md) | 0.37.9 | Redraws the instrument cluster: Apex, Veloce or Circuit |
+| [Cluster Themes](apps/cluster_themes/README.md) | 0.38.0 | Redraws the instrument cluster in one of eleven themes |
 | [HUD Widgets](apps/idrive_hud_widgets/README.md) | 0.17.9 | Your own readouts on the windshield HUD |
 | [Weather](apps/weather/README.md) | 0.1.0 | Weather on the center screen, with a home-screen widget |
 
@@ -34,6 +34,54 @@ An Italian supercar style: a wide arc of lit rev tiles round a big red gear, on 
 A German track-car style: three round dials with red number bands on carbon, white type and blue tyre temperatures.
 
 <p align="center"><img src="docs/images/cluster-circuit.png" width="900" alt="Circuit"></p>
+
+### Aero
+
+A British hypercar style: a silver rev rail across the top of deep navy, with orange accents and a big gear in the middle.
+
+<p align="center"><img src="docs/images/cluster-aero.png" width="900" alt="Aero"></p>
+
+### Vetro
+
+An Italian GT style: a round dial under glass on a perforated metal floor, framed by blue glass panels.
+
+<p align="center"><img src="docs/images/cluster-vetro.png" width="900" alt="Vetro"></p>
+
+### Hexa
+
+A wide glass rev arc over a floor of raised hex tiles lit cyan, with readouts in angled glass panels on both sides.
+
+<p align="center"><img src="docs/images/cluster-hexa.png" width="900" alt="Hexa"></p>
+
+### Giallo
+
+A hooded rev counter with a yellow face, lit through like the classic yellow dials, between two round pods.
+
+<p align="center"><img src="docs/images/cluster-giallo.png" width="900" alt="Giallo"></p>
+
+### Rosso
+
+A round rev counter with the gear in its middle, between two lens-shaped panels on red carbon.
+
+<p align="center"><img src="docs/images/cluster-rosso.png" width="900" alt="Rosso"></p>
+
+### Viaggio
+
+A touring layout: Waze's map across the whole cluster, with a small rev counter at the left and the speed up top.
+
+<p align="center"><img src="docs/images/cluster-viaggio.png" width="900" alt="Viaggio"></p>
+
+### Notte
+
+A chrome-ringed rev counter between a map or readout panel and a now playing panel, on deep navy with blue edge light.
+
+<p align="center"><img src="docs/images/cluster-notte.png" width="900" alt="Notte"></p>
+
+### Pista
+
+A race-car style rev band with shift lights over a big speed, oil, coolant and boost bars on the left, and the tyre pressures on the right (or Waze's map in Comfort).
+
+<p align="center"><img src="docs/images/cluster-pista.png" width="900" alt="Pista"></p>
 
 ## HUD Widgets
 

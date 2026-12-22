@@ -4,6 +4,7 @@ Newest first. Dates are when the build was pushed.
 
 ## Dec 22 2026 (sparner-iq fork)
 
+- **Cluster Themes 0.38.0:** Aero, Vetro, Hexa, Giallo, Rosso, Viaggio, Notte and Pista are back, as they were in the free 0.36.11 (upstream commit da7b579), next to Apex, Veloce and Circuit. They run on the 0.37.9 engine; on the bench each draws the same as in 0.36.11. Not tested on a car.
 - **Cluster Themes 0.37.9 is back**, as it was before it was retired, with the `shared/`, `tools/` and `bench/` files of the same day (upstream commit 0d13d68).
 - **HUD Widgets 0.17.9:** starts again. `car_top.js` was missing from its `shared` list, so 0.17.8 stopped with "Cannot find module './car_top'". Checked on the bench, not on a car.
 
