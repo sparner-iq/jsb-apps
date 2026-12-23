@@ -11,7 +11,7 @@ Free apps for BMW iDrive 7 head units (MGU), installed through the community MGU
 ## Install
 
 1. Install **cluster-render** first, from the `robertnisipeanu/idrive-apps` Store source. Cluster Themes and HUD Widgets draw through it.
-2. In the Store, go to **Settings, Add source**, enter **`sparner-iq/apps`**, and install the apps you want. Keep only one source that offers Cluster Themes: `bimmer-lab/apps` uses the same app id.
+2. In the Store, go to **Settings, Add source**, enter **`sparner-iq/jsb-apps`**, and install the apps you want. Keep only one source that offers Cluster Themes: `bimmer-lab/apps` uses the same app id.
 3. Open the app from the apps menu on the center screen to pick a theme or layout.
 4. The head unit's clock runs on UTC, so set **Settings, Time zone (clock)** once.
 
